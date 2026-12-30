@@ -1,0 +1,90 @@
+@font-face{font-family:Geist;src:url(fonts/geist.woff2);font-weight:100 900}
+@font-face{font-family:"Geist Mono";src:url(fonts/geist-mono.woff2);font-weight:100 900}
+@font-face{font-family:Silk;src:url(fonts/silk-a.woff2)}
+@page{size:210mm 297mm;margin:0}
+:root{--paper:#fbfaf4;--ink:#11102b;--soft:#55546e;--line:rgba(17,16,43,.16);--peer:#5b45ff;--anon:#e06c00;--anon-t:#b85600;--inn-t:#0a7478;--third:#0e8f93}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font:400 13.1px/1.56 Geist,sans-serif;color:var(--ink);background:#d8d6cf}
+a{color:inherit;text-decoration:none}
+.page{position:relative;width:210mm;height:297mm;background:var(--paper);overflow:hidden;break-after:page}
+.page:last-child{break-after:auto}
+.body{position:absolute;left:18mm;right:18mm;top:29mm;height:250mm}
+/* cover */
+.coverart{position:absolute;left:18mm;top:15mm;width:174mm;height:174mm}
+.coverart img{width:100%;height:100%;display:block;image-rendering:pixelated}
+.tiles{position:absolute;inset:0;overflow:hidden}
+.t{position:absolute;width:20%;height:20%;box-shadow:inset 0 0 0 .35mm rgba(255,130,4,.55)}
+.t.o{background:#ff8204}.t.i{background:#5b45ff}.t.a{background:#ffaf01}
+.logo{position:absolute;left:4.4mm;top:4.4mm;color:#11102b;font-size:10.5px;line-height:1.25}
+.logo svg{display:block;margin-bottom:2.6mm}.logo b{display:block;font-weight:600}
+.sq{position:absolute;width:9.6mm;height:9.6mm;background:#11102b}.sq.o{background:#ff8204}.sq.n{background:#5b45ff;mix-blend-mode:multiply}.sq.a{background:#ffaf01}
+.cover h1{position:absolute;left:17mm;top:201mm;font-weight:500;font-size:70px;line-height:1;white-space:nowrap;letter-spacing:-.045em}
+.cover h1::after{content:"";display:inline-block;width:.2em;height:.2em;background:#ff8204;margin-left:.1em}
+.sub{position:absolute;left:18mm;top:225mm;width:130mm;font-size:25px;line-height:1.24;letter-spacing:-.018em;color:var(--soft)}
+.by{position:absolute;left:18mm;right:18mm;top:263mm;padding-top:3.4mm;border-top:1px solid var(--ink);display:flex;gap:10mm;width:140mm;font-size:13.5px;color:var(--soft)}.by b{color:var(--ink);font-weight:600}
+/* running parts */
+.run{position:absolute;left:18mm;top:12mm;display:flex;align-items:center;gap:2.4mm;font-size:11px;line-height:1}
+.run b{font-weight:600}.run span{color:var(--soft);padding-left:2.4mm;border-left:1px solid var(--line)}
+.corner i{position:absolute;width:7mm;height:7mm}
+.corner i:nth-child(1){right:0;top:0;background:#ff8204}.corner i:nth-child(2){right:7mm;top:0;background:#5b45ff}.corner i:nth-child(3){right:0;top:7mm;background:#ffaf01}.corner i:nth-child(4){right:14mm;top:7mm;background:#11102b}
+.corner.v1 i:nth-child(1){background:#5b45ff}.corner.v1 i:nth-child(2){right:14mm;background:#ffaf01}.corner.v1 i:nth-child(3){background:#ff8204;right:7mm}.corner.v1 i:nth-child(4){right:0;top:14mm}
+.corner.v2 i:nth-child(1){background:#ffaf01}.corner.v2 i:nth-child(2){background:#ff8204;right:7mm;top:7mm}.corner.v2 i:nth-child(3){background:#5b45ff}.corner.v2 i:nth-child(4){right:21mm;top:0}
+.flag{position:absolute;left:0;top:29mm;width:3.5mm;height:14mm;background:#ff8204}.flag.v1{background:#5b45ff}.flag.v2{background:#ffaf01}
+.band{position:absolute;left:0;bottom:0;height:7mm;width:210mm;display:flex;background:#ff8204}
+.band i{width:7mm;height:7mm}.band .c1{background:#ffaf01}.band .c2{background:#fa4d1e}.band .c3{background:#ffc659}.band .c4{background:#e63312}
+.ele{position:absolute;bottom:6.8mm}.ele svg,.run svg{display:block}
+.no{position:absolute;right:0;bottom:0;width:14mm;height:14mm;background:#11102b;color:#fbfaf4;font:400 17px/14mm Silk;text-align:center}
+/* text: a reading column with notes beside it */
+.txt{position:relative;padding-right:49mm}
+.txt p{margin-bottom:2.7mm;text-wrap:pretty}
+.txt.cont p{text-indent:0}
+aside{position:absolute;right:0;top:.6mm;width:41mm;padding-top:2mm;border-top:2px solid #ff8204;font-size:11px;line-height:1.42;color:var(--soft)}
+aside b{display:block;color:var(--ink);font-weight:600;font-size:13px;line-height:1.25;margin-bottom:.8mm}
+.h1 h2{font-weight:500;font-size:29px;line-height:1.12;letter-spacing:-.03em;padding:4mm 20mm 3.6mm 0;display:flex;gap:4mm}
+.body>.h1:first-child h2{padding-top:0}
+.h1 i{font:400 27px/1.2 Silk;color:#ff8204;min-width:6mm}
+.h2 h3{font-weight:600;font-size:15.5px;letter-spacing:-.012em;padding:2.2mm 0 1.4mm}.h2 i{font:600 15.5px/1 Geist;font-style:normal;color:var(--anon-t);margin-right:2.4mm}
+ul,ol{margin:0 0 2.7mm;list-style:none}li{position:relative;padding-left:5.4mm;margin-bottom:1.1mm}
+ul li::before{content:"";position:absolute;left:0;top:.58em;width:1.6mm;height:1.6mm;background:#ff8204}
+.txt ol{counter-reset:n}.txt ol li::before{counter-increment:n;content:counter(n);position:absolute;left:0;font-weight:600;color:var(--anon-t)}
+.cite{color:#4a35e0}small{font-size:.84em;color:var(--soft)}code{font:12px "Geist Mono"}
+.cp{color:var(--peer)}.ca{color:var(--anon-t)}.ci{color:var(--inn-t)}
+/* first page */
+.lead{display:grid;grid-template-columns:1fr 46mm;gap:9mm;margin-bottom:4mm}.big{font-weight:500;font-size:40px;letter-spacing:-.04em;line-height:1.05;margin-bottom:4mm}
+.lead p{margin-bottom:2.5mm;font-size:13px}.toc{border-top:2px solid var(--ink);padding-top:2mm;align-self:start;margin-top:3mm}.toc h4{font-size:12px;font-weight:600;margin-bottom:1mm}
+.toc li{padding:0;margin:0;border-top:1px solid var(--line);font-size:10.8px;line-height:1.3}.toc li::before{display:none}.toc a{display:flex;gap:2mm;padding:1.25mm 0}.toc b{font:600 10.8px/1.3 Geist;color:var(--anon-t);width:3mm}.toc span{flex:1}.toc em{font-style:normal;color:var(--soft)}
+/* figures and tables: a line, a number and a sentence. Some figures are printed on a full-width plate */
+.fig{padding:2mm 0 6mm}.fig.float{padding-top:1mm}
+figure header{border-top:2px solid var(--ink);padding:2.2mm 0 0;margin-bottom:4.4mm}
+figure header b{display:block;font:600 11.4px/1 Geist;color:var(--anon-t);margin-bottom:1.5mm}figure header span{display:block;font-weight:500;font-size:18px;line-height:1.2;letter-spacing:-.022em;max-width:150mm}
+.art>svg{display:block;width:100%;height:auto;overflow:visible;font-family:Geist;font-variant-numeric:tabular-nums}
+figcaption{padding-top:3.4mm;max-width:150mm;font-size:11.4px;line-height:1.46;color:var(--soft);text-wrap:pretty}
+.plate{margin:0 -18mm;padding:0 0 7mm!important}.plate figure{padding:7mm 18mm 6mm}.plate header{border:0;padding:0}
+.night figure{background:#17142f;color:#fff}.night figcaption{color:#b9b4dc}.night header b{color:#ff9e38}
+.wall figure{background:#cfe1f1}.wall figcaption{color:#3f4460}
+.tbl header{margin-bottom:2.6mm}.tbl header span{font-size:15px;letter-spacing:-.015em}.tbl figcaption{padding-top:2.2mm;max-width:none}
+table{width:100%;border-collapse:collapse;font-size:11.4px;line-height:1.36;font-variant-numeric:tabular-nums}
+th{font-weight:600;text-align:left;padding:1.7mm 2.4mm;border-bottom:1.4px solid var(--ink);background:#f4f2ea;vertical-align:bottom}td{padding:1.35mm 2.4mm;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl .num tr:last-child td{border-bottom:0}
+th.g{border-bottom:1px solid var(--line)}.num td:not(:first-child),.num th:not(:first-child),.num thead tr:nth-child(2) th{text-align:right}.num th.g{text-align:center!important;border-left:1px solid var(--line)}
+.num td{padding-top:.6mm;padding-bottom:.6mm}.num th{padding-top:1.2mm;padding-bottom:1.2mm}
+.rule td{border-top:1.4px solid var(--ink)}
+.words td{padding:1.8mm 2.4mm}.words tr:last-child td{border-bottom:0}
+/* figure 1 */
+.scene figure{padding:0}.scene header{border-top:2px solid var(--ink);margin:0 18mm 2.8mm;padding-top:2.2mm}.scene figcaption{padding:2.6mm 18mm 0;max-width:none}.scene{padding-bottom:4mm!important}
+.ask{margin:0 18mm 3.4mm;display:grid;grid-template-columns:1fr 1fr;column-gap:13mm;font-size:12px;line-height:1.46}.ask p:first-child{font-size:14.2px;line-height:1.42;letter-spacing:-.012em}.ask p:nth-child(2){grid-row:2;font-size:14px;margin-top:1.4mm}.ask p:nth-child(3){grid-row:1/3;grid-column:2}.ask b{font-weight:600;display:block;text-wrap:balance}
+.rooms{display:flex}.rooms svg{display:block;width:50%;height:auto;font-family:Geist}
+.both{display:grid;grid-template-columns:1fr 1fr;padding:4mm 18mm 0;column-gap:13mm;font-size:13px;line-height:1.46}.both>div:last-child{padding-left:0}
+.both h5{font-size:13px;font-weight:600;margin-bottom:1mm}pre{font:10.4px/1.52 "Geist Mono";white-space:pre-wrap;margin-bottom:2.2mm}pre i{font-style:normal;color:#8f8ca3}
+/* quotes, references */
+blockquote{position:relative;padding-left:7mm;margin:0 0 4mm}blockquote::before{content:"";position:absolute;left:0;top:.7mm;width:3.2mm;height:3.2mm;border-radius:50%;background:var(--peer)}blockquote.anon::before{border-radius:0;background:#ff8204;transform:rotate(45deg) scale(.86)}blockquote.inn::before{border-radius:0;background:#0e8f93}blockquote h5{font-size:11.4px;font-weight:600;color:var(--peer)}blockquote.anon h5{color:var(--anon-t)}blockquote.inn h5{color:var(--inn-t)}blockquote p{font-size:14.6px;line-height:1.42;margin:.6mm 0!important;letter-spacing:-.006em}cite{font-style:normal;font-size:11.2px;color:var(--soft)}
+.note{margin-top:2mm}.note h4{font-size:13px;font-weight:600;margin-bottom:.8mm}.note p{font-size:12px}
+.ref p{display:grid;grid-template-columns:9mm 1fr;font-size:11.6px;line-height:1.42;padding:1.35mm 0;border-top:1px solid var(--line)}.ref b{font-weight:600}.ref a{color:#4a35e0}
+#flow{position:absolute;left:0;top:0;width:174mm;visibility:hidden}
+/* the two notes */
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:8mm}.notes>div{background:#fff;border-top:1.6mm solid #ff8204;padding:4.5mm 5mm 4mm}.notes>div+div{border-color:#5b45ff}
+.notes h5{font-size:13px;font-weight:600;margin-bottom:2.6mm}.notes svg{display:block;width:44mm;height:auto;margin-bottom:3mm}.notes pre{margin:0}.notes mark{background:#ffdcb8;color:inherit}.notes>div+div mark{background:#dcd6ff}
+.key{display:flex;gap:6mm;font-size:11px;color:var(--soft);margin:-1.6mm 0 3mm}.key i{display:inline-block;width:2.4mm;height:2.4mm;margin-right:1.6mm;background:#ff8204}
+.prompt{white-space:pre-wrap;font:9.6px/1.5 "Geist Mono";background:#f4f2ea;padding:3.4mm 4mm;margin:0}
+.num td{white-space:nowrap}.num td:first-child{white-space:normal}

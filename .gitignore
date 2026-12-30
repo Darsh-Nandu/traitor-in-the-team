@@ -1,0 +1,9 @@
+# Secrets
+.env
+.env.*
+__pycache__/
+
+# Working notes and gateway logs
+data/*.log
+website/BRIEF.md
+reports/themed/report.html
